@@ -6,7 +6,7 @@ Currently exploring Rust, machine learning, systems, and self-hosting.
 
 ### Building
 
-- **ZazaDSP:** Cool audio plugins, coming soon.
+- **[Zeroko](https://zeroko.space/):** A runtime for the services your agents build.
 
 ### Elsewhere
 
