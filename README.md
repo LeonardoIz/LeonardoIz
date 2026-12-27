@@ -10,4 +10,4 @@ Currently exploring Rust, machine learning, systems, and self-hosting.
 
 ### Elsewhere
 
-[Portfolio](https://leonardo.izzo.zip) / [Instagram](https://instagram.com/leonardoiz_) / [X](https://x.com/leonardoizzo_)
+[Portfolio](https://me.l7i3.dev) / [Instagram](https://instagram.com/leonardoiz_) / [X](https://x.com/leonardoizzo_)
